@@ -1,0 +1,21 @@
+[Engine]
+# Handles missing service depdencies gracefuly, I.e. loading the service anyways, or canceling the service load
+gracefulMissingServiceDependencies: false
+# Handles missing module property depdencies gracefuly, I.e. enabling the module anyays, or canceling it
+gracefulMissingModulePropertyDependencies: false
+
+[Files]
+# Location for neuron module assemblies
+moduleDirectory: Modules/
+# Location for neuron plugin assemblies
+pluginDirectory: Plugins/
+# Location for non neuron related assemblies
+dependenciesDirectory: Dependencies/
+
+[Logging]
+# Change the minimal importance level for logs
+logLevel: Information
+# Toggle writing console output to a logfile
+fileLogging: true
+# Location and name of the logfile
+logFile: log.txt
